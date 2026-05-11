@@ -1,0 +1,309 @@
+/* General Style */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f7fb;
+    color: #222;
+}
+
+/* Task 1: Header and Navigation */
+header {
+    background: linear-gradient(135deg, #102a43, #1d4ed8);
+    color: white;
+    text-align: center;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+    background-color: rgba(0, 0, 0, 0.25);
+}
+
+.logo {
+    font-size: 26px;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 22px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #ffd166;
+}
+
+.hero {
+    padding: 70px 20px;
+}
+
+.hero h2 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+/* Common Sections */
+.section {
+    padding: 60px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 35px;
+    color: #102a43;
+}
+
+/* Task 2: Profile Card */
+.profile-card {
+    max-width: 420px;
+    margin: 0 auto;
+    padding: 35px 25px;
+    background-color: white;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    text-align: center;
+}
+
+.profile-img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    margin-bottom: 18px;
+    border: 5px solid #1d4ed8;
+}
+
+.profile-card h3 {
+    font-size: 26px;
+    color: #102a43;
+}
+
+.role {
+    color: #1d4ed8;
+    font-weight: bold;
+    margin: 8px 0 15px;
+}
+
+.intro {
+    margin-bottom: 24px;
+    color: #555;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #1d4ed8;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #102a43;
+    transform: translateY(-3px);
+}
+
+/* Task 3: Skill Cards */
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.skill-card {
+    padding: 28px 20px;
+    border-radius: 16px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.10);
+}
+
+.skill-card h3 {
+    margin-bottom: 12px;
+    font-size: 24px;
+}
+
+.html-card {
+    background-color: #e34c26;
+}
+
+.css-card {
+    background-color: #264de4;
+}
+
+.js-card {
+    background-color: #f0a500;
+}
+
+.responsive-card {
+    background-color: #16a085;
+}
+
+/* Projects */
+.project-box {
+    max-width: 760px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 28px;
+    border-radius: 16px;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.10);
+}
+
+.project-box h3 {
+    color: #1d4ed8;
+    margin-bottom: 10px;
+}
+
+/* Task 4: Counter Card */
+.counter-card {
+    max-width: 360px;
+    margin: 0 auto;
+    padding: 35px 25px;
+    background-color: #102a43;
+    color: white;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.16);
+}
+
+.counter-card h3 {
+    margin-bottom: 15px;
+}
+
+#counterValue {
+    font-size: 54px;
+    font-weight: bold;
+    color: #ffd166;
+}
+
+/* Task 5: Contact Form */
+form {
+    max-width: 620px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.10);
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #102a43;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #1d4ed8;
+}
+
+#charCount {
+    margin-top: 8px;
+    font-weight: bold;
+    color: #16a085;
+}
+
+.form-message {
+    display: none;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.form-message.error {
+    display: block;
+    background-color: #ffe5e5;
+    color: #b00020;
+    border: 1px solid #ffb3b3;
+}
+
+.form-message.success {
+    display: block;
+    background-color: #e7f8ee;
+    color: #137333;
+    border: 1px solid #a7e3bd;
+}
+
+.submit-btn {
+    margin-top: 18px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 22px;
+    background-color: #102a43;
+    color: white;
+}
+
+/* Responsive Design Using Media Query */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 12px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-links li {
+        padding: 8px 0;
+        border-top: 1px solid rgba(255, 255, 255, 0.25);
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 45px 5%;
+    }
+}
